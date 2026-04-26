@@ -4,7 +4,21 @@
       "name": "example-automation",
       "path": "examples/automation",
       "enabled": true
+    },
+    {
+      "name": "telegram-adapter",
+      "path": "telegram-adapter",
+      "enabled": true,
+      "description": "Telegram 多渠道適配器",
+      "version": "1.0.0"
+    },
+    {
+      "name": "discord-adapter",
+      "path": "discord-adapter",
+      "enabled": true,
+      "description": "Discord 多渠道適配器",
+      "version": "1.0.0"
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

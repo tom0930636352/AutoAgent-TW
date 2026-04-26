@@ -1,0 +1,12 @@
+{
+  "bot_token": "${TELEGRAM_BOT_TOKEN}",
+  "admin_uids": [],
+  "mode": "polling",
+  "webhook": {
+    "url": "",
+    "cert": "",
+    "port": 8443
+  },
+  "allowed_chats": [],
+  "blocked_chats": []
+}

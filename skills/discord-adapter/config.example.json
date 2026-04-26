@@ -1,0 +1,16 @@
+{
+  "bot_token": "${DISCORD_BOT_TOKEN}",
+  "admin_uids": [],
+  "guild_id": null,
+  "allowed_channels": [],
+  "blocked_channels": [],
+  "intents": {
+    "message_content": true,
+    "members": true,
+    "presences": false
+  },
+  "activity": {
+    "type": "watching",
+    "text": "AutoAgent-TW"
+  }
+}
